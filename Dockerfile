@@ -4,7 +4,7 @@
 # readability). Get the digest with:
 #   docker buildx imagetools inspect ghcr.io/astral-sh/uv:0.7.13
 # then append  @sha256:<digest>  to the reference.
-FROM ghcr.io/astral-sh/uv:0.13.9@sha256:d3b601f0c7b118bc1753febf7c41cc80981df678445e0254284eecf84db79a7d AS uv
+FROM ghcr.io/astral-sh/uv:0.13.13@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba268187a561bb27af AS uv
 
 # ---- builder ----
 # Base image pinned by digest for reproducibility / supply-chain; Dependabot
